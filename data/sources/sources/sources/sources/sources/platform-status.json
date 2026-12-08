@@ -4,7 +4,7 @@
     "name": "Bonfire / Euna",
     "status": "blocked",
     "note": "Bonfire / Euna: robots.txt disallows the public page we would have read. Listings were not copied.",
-    "checked": "2026-12-03T13:21:12.303Z",
+    "checked": "2026-12-04T19:43:11.224Z",
     "url": "https://harriscountytx.bonfirehub.com/opportunities/rss"
   },
   {
@@ -12,7 +12,7 @@
     "name": "BidNet Direct",
     "status": "skipped",
     "note": "BidNet Direct robots.txt allows a generic crawler on the open-solicitations path, disallows paged search URLs, sets a crawl delay, and blocks a list of automated-bot user agents. The terms page is a client-rendered app, so we could not read a license that allows copying those listings into another product. Skipped.",
-    "checked": "2026-12-03T13:21:12.572Z",
+    "checked": "2026-12-04T19:43:11.308Z",
     "url": "https://www.bidnetdirect.com/solicitations/open-bids"
   },
   {
@@ -20,7 +20,7 @@
     "name": "DemandStar",
     "status": "skipped",
     "note": "DemandStar robots.txt does not disallow the homepage. The terms of use were not available as a stable public document that grants the right to copy solicitations, so no listings were copied.",
-    "checked": "2026-12-03T13:21:12.705Z",
+    "checked": "2026-12-04T19:43:11.383Z",
     "url": "https://www.demandstar.com/"
   },
   {
@@ -28,7 +28,7 @@
     "name": "PlanetBids",
     "status": "skipped",
     "note": "PlanetBids: robots.txt HTTP 405 PlanetBids does not publish one nationwide open-bid feed we can read without a login. Agency sites on this platform are recorded one by one when a jurisdiction URL is known. No listings were copied from the vendor homepage.",
-    "checked": "2026-12-03T13:21:13.093Z",
+    "checked": "2026-12-04T19:43:11.704Z",
     "url": "https://www.planetbids.com/"
   },
   {
@@ -36,7 +36,7 @@
     "name": "OpenGov Procurement",
     "status": "blocked",
     "note": "OpenGov Procurement: robots.txt was not a robots file (HTML challenge or app shell) Listings were not copied.",
-    "checked": "2026-12-03T13:21:14.971Z",
+    "checked": "2026-12-04T19:43:11.821Z",
     "url": "https://procurement.opengov.com/"
   },
   {
@@ -44,7 +44,7 @@
     "name": "IonWave",
     "status": "skipped",
     "note": "IonWave does not publish one nationwide open-bid feed we can read without a login. Agency sites on this platform are recorded one by one when a jurisdiction URL is known. No listings were copied from the vendor homepage.",
-    "checked": "2026-12-03T13:21:15.191Z",
+    "checked": "2026-12-04T19:43:11.996Z",
     "url": "https://www.ionwave.net/"
   },
   {
@@ -52,7 +52,7 @@
     "name": "BuyBoard",
     "status": "skipped",
     "note": "BuyBoard does not publish one nationwide open-bid feed we can read without a login. Agency sites on this platform are recorded one by one when a jurisdiction URL is known. No listings were copied from the vendor homepage.",
-    "checked": "2026-12-03T13:21:15.339Z",
+    "checked": "2026-12-04T19:43:12.153Z",
     "url": "https://www.buyboard.com/"
   },
   {
@@ -60,7 +60,7 @@
     "name": "Periscope Holdings",
     "status": "skipped",
     "note": "Periscope Holdings does not publish one nationwide open-bid feed we can read without a login. Agency sites on this platform are recorded one by one when a jurisdiction URL is known. No listings were copied from the vendor homepage.",
-    "checked": "2026-12-03T13:21:15.519Z",
+    "checked": "2026-12-04T19:43:12.498Z",
     "url": "https://www.periscopeholdings.com/"
   },
   {
@@ -68,7 +68,7 @@
     "name": "Jaggaer",
     "status": "skipped",
     "note": "Jaggaer does not publish one nationwide open-bid feed we can read without a login. Agency sites on this platform are recorded one by one when a jurisdiction URL is known. No listings were copied from the vendor homepage.",
-    "checked": "2026-12-03T13:21:15.749Z",
+    "checked": "2026-12-04T19:43:12.599Z",
     "url": "https://www.jaggaer.com/"
   },
   {
@@ -76,7 +76,7 @@
     "name": "SAP Ariba",
     "status": "blocked",
     "note": "SAP Ariba: robots.txt disallows the public page we would have read. Listings were not copied.",
-    "checked": "2026-12-03T13:21:16.067Z",
+    "checked": "2026-12-04T19:43:13.060Z",
     "url": "https://service.ariba.com/"
   },
   {
@@ -84,7 +84,7 @@
     "name": "CivicPlus",
     "status": "skipped",
     "note": "CivicPlus does not publish one nationwide open-bid feed we can read without a login. Agency sites on this platform are recorded one by one when a jurisdiction URL is known. No listings were copied from the vendor homepage.",
-    "checked": "2026-12-03T13:21:16.232Z",
+    "checked": "2026-12-04T19:43:13.186Z",
     "url": "https://www.civicplus.com/"
   }
 ]
