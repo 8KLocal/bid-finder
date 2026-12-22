@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T16:11:48.037Z",
+  "updated": "2026-12-21T20:16:00.480Z",
   "disclaimer": "Jurisdiction list is the Census Bureau Vintage 2024 subcounty population file (states, active counties, incorporated places, and active minor civil divisions). A row is covered only after its public bid page is fetched under robots.txt. This is not 100% of U.S. governments and not 100% of open bids.",
   "census": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024.csv",
   "totals": {
@@ -23,10 +23,10 @@
   "specialsNote": "School districts, universities, transit, housing authorities, and utilities are a short seeded list, not a complete census.",
   "statusCounts": {
     "verified": 45,
-    "needs-adapter": 461,
-    "unseen": 33847,
-    "blocked": 268,
-    "no-bid-page": 228,
+    "needs-adapter": 473,
+    "unseen": 33822,
+    "blocked": 274,
+    "no-bid-page": 235,
     "ok": 31,
     "unreachable": 3
   },
@@ -46,10 +46,10 @@
     },
     "place": {
       "ok": 18,
-      "blocked": 138,
-      "no-bid-page": 98,
-      "needs-adapter": 257,
-      "unseen": 489
+      "blocked": 140,
+      "no-bid-page": 104,
+      "needs-adapter": 274,
+      "unseen": 464
     }
   }
 }
